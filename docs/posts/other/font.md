@@ -9,7 +9,7 @@ next: false
 - SF Mono
 - Fira Code
 - Cascadia Mono
-
+  Consolas, 'Courier New', monospace
 - 以上字体先安装, 再配置.
 
 ---
